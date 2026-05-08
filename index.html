@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<!--
+  Anzar Digital — Agency Website
+  Built by Mehdi (https://github.com/Sycorlax)
+  vanilla HTML/CSS/JS. No frameworks.
+-->
+<html lang="en">
+<head>
+    <!-- Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anzar Digital — Helping small businesses close the digital gap with websites, AI tools, automation, and growth strategies.">
+    <meta property="og:title" content="Anzar Digital — We Guide You Online">
+    <meta property="og:description" content="A calm, human-centered digital agency helping local businesses build websites, automate workflows, adopt AI tools, and grow online.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://anzaragency.github.io/Anzar_agency/">
+    <meta property="og:image" content="https://anzaragency.github.io/Anzar_agency/imgs/svg.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Anzar Digital — We Guide You Online">
+    <meta name="twitter:description" content="A calm, human-centered digital agency helping local businesses build websites, automate workflows, adopt AI tools, and grow online.">
+    <title>Anzar Digital — We Guide You Online</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="imgs/svg.svg">
+    <link rel="apple-touch-icon" href="imgs/svg.svg">
+    <!-- Fonts: Outfit (headings) + Playfair Display (serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <!-- Styles (shared with services.html) -->
+    <link rel="stylesheet" href="common.css">
+</head>
+<body>
+
+    <!-- Skip link for keyboard users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Page loader: logo card drops in with spin, then fades out -->
+    <div class="page-loader">
+        <div class="loader-logo">
+            <img src="imgs/svg.svg" alt="Anzar Digital">
+        </div>
+    </div>
+
+    <!-- Noise grain overlay -->
+    <div class="noise"></div>
+
+    <!-- Navbar: sticky top nav, "scrolled" class on scroll, mobile toggle < 768px -->
+    <nav id="navbar">
+        <a href="#" class="nav-logo">
+            <div class="logo-mark">
+                <img src="imgs/svg.svg" alt="Anzar Digital">
+            </div>
+            <span class="logo-text">Anzar Digital</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="services.html">Pricing</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="mailto:amberagnecy@gmail.com" class="nav-cta">Get in Touch</a></li>
+        </ul>
+        <div class="mobile-toggle" role="button" tabindex="0" aria-label="Toggle menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero: headline, subtitle, CTA + visual stats cards -->
+    <section class="hero" id="main-content">
+        <div class="hero-mesh">
+            <div class="mesh-blob"></div>
+            <div class="mesh-blob"></div>
+            <div class="mesh-blob"></div>
+            <div class="mesh-blob"></div>
+        </div>
+        <div class="hero-grid"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>Now accepting new clients for 2026</span>
+            </div>
+            <h1>Helping small businesses<br>close the <em>digital gap</em></h1>
+            <p class="hero-subtitle">I started this because I wanted to help small businesses like yours — to guide you, explain how things work, and help you reach higher. No Bullshit, no upsells. Just honest help to close the gap between where you are and where you want to be.</p>
+            <p class="hero-location">Websites from $150 · Based in Tetouan :3</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">
+                    <span>Start a Conversation</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+                <a href="#services" class="btn btn-ghost">See What We Do</a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-card visual-card-1">
+                <div class="card-stat">
+                    <div class="stat-icon pink">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <div>
+                        <div class="card-stat-number">+127%</div>
+                        <div class="card-stat-label">Avg. traffic growth</div>
+                    </div>
+                </div>
+                <div class="card-bar">
+                    <div class="card-bar-fill" style="width: 75%"></div>
+                </div>
+            </div>
+
+            <div class="visual-card visual-card-2">
+                <div class="card-stat">
+                    <div class="stat-icon fuchsia">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/></svg>
+                    </div>
+                    <div>
+                        <div class="card-stat-number">AI Ready</div>
+                        <div class="card-stat-label">Tools integrated</div>
+                    </div>
+                </div>
+                <div class="card-tags">
+                    <span class="card-tag fuchsia">Automation</span>
+                    <span class="card-tag">Chatbots</span>
+                    <span class="card-tag orange">Analytics</span>
+                </div>
+            </div>
+
+            <div class="visual-card visual-card-3">
+                <div class="card-stat">
+                    <div class="stat-icon orange">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                    </div>
+                    <div>
+                        <div class="card-stat-number">50+</div>
+                        <div class="card-stat-label">Projects done</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scrolling marquee of service keywords -->
+    <section class="marquee-section">
+        <div class="marquee">
+            <div class="marquee-item"><span class="marquee-dot"></span><span>Web Design</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>App Development</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>AI Integration</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>Digital Audits</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>Social Media</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>Workflow Automation</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>Growth Strategy</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>Web Design</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>App Development</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>AI Integration</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>Digital Audits</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>Social Media</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>Workflow Automation</span></div>
+            <div class="marquee-item"><span class="marquee-dot"></span><span>Growth Strategy</span></div>
+        </div>
+    </section>
+
+    <!-- Services preview: 6 cards linking to services.html pricing -->
+    <section id="services" class="services section-center">
+        <div class="reveal">
+            <div class="section-eyebrow section-eyebrow-center">
+                <span class="eyebrow-line"></span>
+                <span>What We Do</span>
+            </div>
+            <h2 class="section-title section-title-center">Everything digital,<br>handled with care</h2>
+            <p class="section-subtitle section-subtitle-center">From building your first website to integrating AI tools — we're your calm partner through every step.</p>
+        </div>
+
+        <div class="services-grid">
+            <a href="services.html#websites" class="service-card reveal">
+                <div class="service-icon-wrap si-pink">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+                </div>
+                <h3>Websites & Web Apps</h3>
+                <p>Beautiful, fast websites that represent your brand and convert visitors into customers.</p>
+                <div class="service-price"><span>From</span> $150 <span>/ one-time</span></div>
+                <div class="service-arrow">
+                    <span>Learn more</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </div>
+            </a>
+
+            <a href="services.html#audits" class="service-card reveal">
+                <div class="service-icon-wrap si-fuchsia">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z"/><circle cx="12" cy="15" r="1"/></svg>
+                </div>
+                <h3>Digital Audits</h3>
+                <p>Comprehensive analysis of your current digital presence with actionable improvement strategies.</p>
+                <div class="service-price"><span>From</span> $199 <span>/ one-time</span></div>
+                <div class="service-arrow">
+                    <span>Learn more</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </div>
+            </a>
+
+            <a href="services.html#ai" class="service-card reveal">
+                <div class="service-icon-wrap si-orange">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/></svg>
+                </div>
+                <h3>AI Tool Adoption</h3>
+                <p>Find and implement the right AI tools to boost efficiency and give you a competitive edge.</p>
+                <div class="service-price"><span>From</span> $399 <span>/ one-time</span></div>
+                <div class="service-arrow">
+                    <span>Learn more</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </div>
+            </a>
+
+            <a href="services.html#automation" class="service-card reveal">
+                <div class="service-icon-wrap si-rose">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </div>
+                <h3>Workflow Automation</h3>
+                <p>Eliminate repetitive tasks and streamline operations with smart, custom-built automations.</p>
+                <div class="service-price"><span>From</span> $299 <span>/ month</span></div>
+                <div class="service-arrow">
+                    <span>Learn more</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </div>
+            </a>
+
+            <a href="services.html#growth" class="service-card reveal">
+                <div class="service-icon-wrap si-blue">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                </div>
+                <h3>Growth Strategy</h3>
+                <p>Data-driven growth plans tailored to your business goals, market, and customer behavior.</p>
+                <div class="service-price"><span>From</span> $499 <span>/ month</span></div>
+                <div class="service-arrow">
+                    <span>Learn more</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </div>
+            </a>
+
+            <a href="services.html#social" class="service-card reveal">
+                <div class="service-icon-wrap si-pink">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h3>Social Media & Ads</h3>
+                <p>Engaging content strategies and targeted campaigns that connect with your ideal audience.</p>
+                <div class="service-price"><span>From</span> $399 <span>/ month</span></div>
+                <div class="service-arrow">
+                    <span>Learn more</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Pricing teaser: links to full pricing on services.html -->
+    <section id="pricing" class="pricing section-center">
+        <div class="reveal">
+            <div class="section-eyebrow section-eyebrow-center">
+                <span class="eyebrow-line"></span>
+                <span>Pricing</span>
+                <span class="eyebrow-line"></span>
+            </div>
+            <h2 class="section-title section-title-center">Transparent pricing<br>for every budget</h2>
+            <p class="section-subtitle section-subtitle-center">Websites from $150, audits from $199, and monthly plans starting at $299. See our full pricing and packages on the services page.</p>
+            <a href="services.html#websites" class="btn btn-primary">
+                <span>View All Services & Pricing</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- About: story, features, and industries we serve -->
+    <section id="about" class="about">
+        <div class="about-grid">
+            <div class="about-content reveal">
+            <div class="section-eyebrow">
+                <span class="eyebrow-line"></span>
+                <span>Why Anzar Digital</span>
+            </div>
+            <h2 class="section-title">Calm guidance<br>in a noisy world</h2>
+            <p class="about-text">Digital transformation can feel overwhelming. We break it down into manageable steps, always keeping your business goals and customer experience at the center. No Bullshit, no pressure — just real results.</p>
+
+            <div class="about-features">
+                <div class="about-feature">
+                    <div class="feature-check">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11 3 3L22 4"/></svg>
+                    </div>
+                    <span class="feature-text">Human-first approach</span>
+                </div>
+                <div class="about-feature">
+                    <div class="feature-check">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11 3 3L22 4"/></svg>
+                    </div>
+                    <span class="feature-text">No technical jargon</span>
+                </div>
+                <div class="about-feature">
+                    <div class="feature-check">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11 3 3L22 4"/></svg>
+                    </div>
+                    <span class="feature-text">Tailored solutions</span>
+                </div>
+                <div class="about-feature">
+                    <div class="feature-check">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11 3 3L22 4"/></svg>
+                    </div>
+                    <span class="feature-text">Ongoing support</span>
+                </div>
+            </div>
+        </div>
+
+            <div class="about-visual reveal">
+                <div class="visual-stack">
+                    <div class="visual-layer visual-layer-1">
+                        <div class="visual-layer-inner">
+                            <div class="layer-emoji">🏨</div>
+                            <div class="layer-title">Hotels & Hospitality</div>
+                            <div class="layer-text">Online booking, digital presence, guest experience</div>
+                        </div>
+                    </div>
+                    <div class="visual-layer visual-layer-2">
+                        <div class="visual-layer-inner">
+                            <div class="layer-emoji">🛍️</div>
+                            <div class="layer-title">Retail & E-commerce</div>
+                            <div class="layer-text">Online stores, inventory systems, marketing</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials: placeholder cards, replace with real client reviews -->
+    <section id="testimonials" class="testimonials section-center">
+        <div class="reveal">
+            <div class="section-eyebrow section-eyebrow-center">
+                <span class="eyebrow-line"></span>
+                <span>Client Stories</span>
+            </div>
+            <h2 class="section-title section-title-center">Loved by local<br>businesses</h2>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card reveal">
+                <div class="testimonial-stars">
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                </div>
+                <p class="testimonial-text">"Anzar Digital transformed our hotel's online presence. Bookings increased by 40% in just three months. They truly understood our needs."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar av-pink">SM</div>
+                    <div class="author-info">
+                        <h4>Sarah Mitchell</h4>
+                        <p>Manager, Seaside Boutique Hotel</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="testimonial-stars">
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                </div>
+                <p class="testimonial-text">"Finally, an agency that speaks our language. They automated our inventory system and saved us hours every week."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar av-fuchsia">JR</div>
+                    <div class="author-info">
+                        <h4>James Rodriguez</h4>
+                        <p>Owner, Coastal Retail Co.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="testimonial-stars">
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                </div>
+                <p class="testimonial-text">"The AI tools they recommended changed how we handle customer inquiries. Response time dropped from hours to minutes."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar av-orange">AL</div>
+                    <div class="author-info">
+                        <h4>Ana Lemos</h4>
+                        <p>Director, Harbor Services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact: email card, hours card, consultation card + form + WhatsApp -->
+    <section id="contact" class="contact-section">
+        <div class="contact-header reveal">
+            <div class="section-eyebrow section-eyebrow-center">
+                <span class="eyebrow-line"></span>
+                <span>Get in Touch</span>
+                <span class="eyebrow-line"></span>
+            </div>
+            <h2 class="section-title section-title-center">Let's start a<br>conversation</h2>
+            <p class="section-subtitle section-subtitle-center">Reach out however you prefer. We respond within 24 hours.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card reveal">
+                <div class="contact-icon-wrap">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <h3>Email Us</h3>
+                <p>The fastest way to reach us. We typically respond within a few hours.</p>
+                <a href="mailto:amberagnecy@gmail.com" class="contact-link">anzaragnecy@gmail.com</a>
+            </div>
+
+            <div class="contact-card reveal">
+                <div class="contact-icon-wrap">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <h3>Working Hours</h3>
+                <p>Monday to Friday</p>
+                <span class="contact-link">9:00 AM — 6:00 PM</span>
+            </div>
+
+            <div class="contact-card reveal">
+                <div class="contact-icon-wrap">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 16-4-4-4 4"/><path d="M6 20h4"/><path d="M14 20h4"/><path d="M2 10V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v6"/><path d="M10 2v2"/><path d="M14 2v2"/></svg>
+                </div>
+                <h3>Free Consultation</h3>
+                <p>Book a no-pressure call. We'll discuss your needs and how we can help.</p>
+                <a href="mailto:amberagnecy@gmail.com?subject=Free Consultation Request" class="contact-link">Book a Call →</a>
+            </div>
+        </div>
+
+        <div class="contact-bottom">
+            <div class="contact-form-wrap reveal">
+                <div class="contact-form-header">
+                    <h3>Send us a message</h3>
+                    <p>We'll get back to you within 24 hours</p>
+                </div>
+                <form class="contact-form" action="https://formsubmit.co/amberagnecy@gmail.com" method="POST">
+                    <input type="hidden" name="_next" value="thanks.html">
+                    <input type="hidden" name="_captcha" value="false">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" name="name" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" name="email" id="email" placeholder="Your Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject (optional)</label>
+                        <input type="text" name="_subject" id="subject" placeholder="Subject (optional)">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Tell us about your project...</label>
+                        <textarea name="message" id="message" placeholder="Tell us about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        Send Message
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </button>
+                    <span class="form-note">No spam. Just a conversation about your project.</span>
+                </form>
+            </div>
+
+            <div class="contact-whatsapp-card reveal">
+                <div class="contact-whatsapp-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </div>
+                <h3>Ready to grow your<br>digital presence?</h3>
+                <p>Chat with us on WhatsApp. No pressure, no jargon — just a conversation about where you are and where you want to go.</p>
+                <a href="https://wa.me/212719371805?text=Hi%20Anzar%20Digital!%20I'd%20like%20to%20talk%20about%20a%20project." class="btn-whatsapp">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer: brand, links, social icons -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="footer-logo-text">Anzar Digital</span>
+                <p>Your calm, human partner for digital transformation. Helping local businesses thrive online since 2026. Serving Tetouan and surrounding areas.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html#websites">Web Development</a></li>
+                    <li><a href="services.html#audits">Digital Audits</a></li>
+                    <li><a href="services.html#ai">AI Integration</a></li>
+                    <li><a href="services.html#automation">Automation</a></li>
+                    <li><a href="services.html#growth">Growth Strategy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#testimonials">Client Stories</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Anzar Digital. All rights reserved.</span>
+            <span class="footer-credit">Built by <a href="https://github.com/Sycorlax" target="_blank" rel="noopener">sycorlax :3</a> </span>
+            <div class="footer-social">
+                <a href="https://github.com/Sycorlax" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/sycorlax/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+                <a href="https://wa.me/212719371805" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="common.js"></script>
+</body>
+</html>
